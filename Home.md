@@ -3,3 +3,5 @@
 初歩的英語の参考サイト<br>
 ・that節<br>
 URL: http://honmono-eigo.com/syokyuu/meishisetsu1.html <br>
+・キネクトv2のopen,close等<br>
+URL: http://www.buildinsider.net/small/kinectv2cpp/05 <br>
